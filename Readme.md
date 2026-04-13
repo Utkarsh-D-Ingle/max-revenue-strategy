@@ -1,5 +1,6 @@
 # 📊 Airbnb Data Analysis: Revenue & Pricing Insights
 
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458)
 ![SQL](https://img.shields.io/badge/SQL-Data_Querying-003B57)
