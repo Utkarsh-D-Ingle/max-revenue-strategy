@@ -1,26 +1,45 @@
 # 📊 Airbnb Data Analysis: Revenue & Pricing Insights
 
+An end-to-end data analysis project using **SQL, Python, Pandas, Matplotlib, and Excel** to analyze Airbnb revenue, pricing, sales, property characteristics, and location-based trends.
+
+The project combines technical data analysis with business-oriented reporting through an interactive Excel dashboard.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458)
 ![SQL](https://img.shields.io/badge/SQL-Data_Querying-003B57)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-red)
+![Excel](https://img.shields.io/badge/Excel-Interactive_Dashboard-217346)
 
 ---
 
 ## 📌 Project Snapshot
 
-- **Dataset:** Airbnb listings dataset (~10,000+ records)  
-- **Tools Used:** SQL, Python (Pandas), Matplotlib, Excel  
-- **Skills Demonstrated:** Data Cleaning, SQL Analysis, KPI Reporting, Data Visualization  
-- **Objective:** Analyze factors affecting Airbnb revenue and identify key pricing and demand trends  
+- **Dataset:** Airbnb listings dataset (~10,000+ records)
+- **Tools Used:** SQL, Python (Pandas), Matplotlib, Excel
+- **SQL:** Data querying, aggregation, filtering, and KPI analysis
+- **Python/Pandas:** Data cleaning, transformation, and analysis
+- **Matplotlib:** Analytical visualization and trend exploration
+- **Excel:** Interactive dashboard and KPI reporting
+- **Skills Demonstrated:** Data Cleaning, SQL Analysis, Exploratory Data Analysis, KPI Reporting, Data Visualization, Dashboard Development
+- **Objective:** Analyze factors affecting Airbnb revenue and identify key pricing, sales, and demand trends
 
 ---
 
-## Problem Statement
+## 🎯 Problem Statement
 
-Many Airbnb hosts focus only on increasing bookings.  
-This project analyzes how different factors like **location, property type, capacity, and customer experience** impact **overall revenue**, helping identify better pricing and listing strategies.
+Many Airbnb hosts focus primarily on increasing bookings.
+
+However, revenue can also be influenced by factors such as:
+
+- Location
+- Property type
+- Room type
+- Number of bedrooms
+- Property capacity
+- Customer experience
+- Response time
+
+This project analyzes these factors to identify patterns in revenue and sales and provide insights that can support better pricing and listing strategies.
 
 ---
 
@@ -164,37 +183,69 @@ ORDER BY avg_revenue ASC;
 
 ---
 
-## Data Visualization
+# Python & Pandas Analysis
 
-- Created visualizations to compare:
-  - Revenue vs Booking Volume  
-  - Revenue by Room Type  
-  - Revenue by Location  
-  - Customer Service Impact  
+Python was used as the primary analytical environment for preparing and exploring the dataset.
 
-- Used charts to clearly communicate trends and patterns for decision-making  
+## Data Cleaning
 
----
+Using Pandas, the dataset was prepared by:
+ * Handling missing values
+ * Removing duplicates
+ * Managing inconsistent data
+ * Preparing fields for analysis
+ 
+## Data Analysis
 
-## ️Approach
+Python was then used to:
+ * Calculate KPIs
+ * Explore relationships between variables
+ * Analyze revenue patterns
+ * Compare different property characteristics
+ * Investigate location-based trends
 
-1. **Data Cleaning (Python - Pandas):**
-   - Handled missing values, duplicates, and inconsistent data  
+# 📊 Interactive Excel Dashboard
 
-2. **Data Analysis (SQL + Python):**
-   - Extracted KPIs and performed trend analysis  
+To complement the Python and Matplotlib analysis, an interactive Excel dashboard was created as a business-facing reporting layer.
+Rather than simply recreating the Python charts, the dashboard focuses on allowing users to interactively explore the analyzed data through KPIs, filters, and business-oriented visualizations.
 
-3. **Visualization (Matplotlib):**
-   - Built charts to present insights in a clear and structured format  
+## Dashboard Features
 
----
+### KPI Cards
+Provides an at-a-glance view of:
+ * Total Sales
+ * Total Revenue
+ * Average Sale
+ * Average Price
+### Interactive Filters
+Users can filter the dashboard by:
+ * City
+ * Area
+ * Room Type
+### Dashboard Visualizations
+The dashboard includes:
+ * Revenue by City
+ * Sales by City
+ * Revenue by Room Type
+ * Revenue by Bedroom Count
+ * Revenue by Bathroom Count
+ * Regional Revenue Distribution
+ 
+## Dashboard Purpose
 
-## Outcome
+The Excel dashboard is designed for interactive KPI monitoring and business reporting.
+While Python and Matplotlib were used for analytical exploration and visualization, Excel serves as an accessible reporting interface—allowing business stakeholders to filter data and evaluate revenue and sales patterns without needing to query the underlying dataset directly.
 
-- Identified key factors driving **20–30% differences in revenue**  
-- Demonstrated ability to:
-  - Clean and analyze large datasets  
-  - Write SQL queries for business insights  
-  - Present findings in a clear, structured manner  
+# 📊 Outcome
 
----
+The analysis identified key factors associated with **20–30% differences in revenue** and demonstrated an end-to-end approach to data analysis.
+The project demonstrates the ability to:
+ * Clean and prepare a large dataset
+ * Write SQL queries for business analysis
+ * Perform exploratory analysis using Python and Pandas
+ * Create analytical visualizations with Matplotlib
+ * Calculate and communicate business KPIs
+ * Build an interactive Excel dashboard
+ * Translate analytical findings into business-oriented reporting
+
+ 
